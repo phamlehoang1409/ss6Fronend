@@ -1,0 +1,17 @@
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white; 
+    font-size: 16px;
+    cursor: pointer;
+}
+[data-type="primary"] {
+    background-color: #007bff; 
+}
+[data-type="secondary"] {
+    background-color: #6c757d; 
+}
+[data-type="danger"] {
+    background-color: #dc3545; 
+}

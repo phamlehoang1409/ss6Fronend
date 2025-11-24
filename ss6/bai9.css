@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: lavender;
+}
+td{
+    background-color: rgb(18, 129, 133);
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 5px;
+    color: white;
+}
+td:hover {
+    background-color: rgb(29, 190, 177);
+    cursor: pointer;
+}
+button{
+    background-color: rgb(206, 209, 2);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+
+}
+button::after {
+    content: " \2192";
+    margin-left: 5px;
+}

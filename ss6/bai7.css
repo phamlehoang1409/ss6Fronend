@@ -1,0 +1,38 @@
+ #post-container {
+     width: 500px;
+     background-color: #eef7fa;
+     padding: 20px;
+     margin: 50px auto;
+     font-family: sans-serif;
+
+ }
+
+ .post-item {
+     background-color: #dbebf4;
+     padding: 10px;
+     overflow: hidden;
+    
+ }
+
+ .post-item img {
+     float: left;
+     width: 100px;
+     height: 70px;
+     margin-right: 15px;
+ }
+ .post-item a {
+     text-decoration: none;
+     color: #005a87;
+     font-weight: bold;
+     font-size: 16px;
+     line-height: 70px;
+ }
+
+ .post-item:hover {
+     background-color: #f57ef5;
+     cursor: pointer;
+ }
+ .post-item a::after {
+     content: " \2192";
+     margin-left: 5px;
+ }

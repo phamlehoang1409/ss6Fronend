@@ -1,0 +1,26 @@
+#register-form {
+    max-width: 400px; 
+    margin: 0 auto;   
+    padding: 20px;    
+    border: 1px solid #ddd;  
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+[type="text"],
+[type="email"],
+[type="password"] {
+    width: 100%;           
+    padding: 10px;         
+    border: 1px solid #ccc; 
+    border-radius: 4px;    
+    box-sizing: border-box; 
+    border: 1px solid #0fe9de;
+}
+button{           
+    background-color: #39a0c9; 
+    color: white;          
+    padding: 10px;         
+    border: none;          
+    border-radius: 4px;    
+    cursor: pointer;       
+}
